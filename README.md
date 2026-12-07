@@ -39,3 +39,10 @@ Vercel Environment Variables:
 ## Deploy
 
 Vercel: https://gamehub-ai-main.vercel.app (`vercel.json` SPA yo'naltirishni sozlaydi).
+
+## Ishga tushirish
+
+```
+npm install
+npm run dev
+```
